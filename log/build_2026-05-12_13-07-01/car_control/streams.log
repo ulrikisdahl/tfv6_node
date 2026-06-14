@@ -1,0 +1,189 @@
+[0.006s] Invoking command in '/home/ulrikyi/master/naplab-niro/build/car_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/ulrikyi/master/naplab-niro/build/car_control -- -j32 -l32
+[0.032s] [  1%] Built target car_control__rosidl_generator_type_description
+[0.033s] [  3%] Built target car_control__rs
+[0.036s] [  3%] Built target ament_cmake_python_symlink_car_control
+[0.041s] [  4%] Built target car_control__cpp
+[0.043s] [ 22%] Built target car_control__rosidl_generator_c
+[0.053s] [ 31%] Built target car_control__rosidl_typesupport_introspection_c
+[0.053s] [ 39%] Built target car_control__rosidl_typesupport_fastrtps_c
+[0.054s] [ 47%] Built target car_control__rosidl_typesupport_c
+[0.054s] [ 62%] Built target car_control__rosidl_typesupport_cpp
+[0.054s] [ 63%] Built target car_control__rosidl_typesupport_introspection_cpp
+[0.054s] [ 72%] Built target car_control__rosidl_typesupport_fastrtps_cpp
+[0.066s] [ 75%] Built target comma_node
+[0.067s] [ 80%] Built target gnss_node
+[0.067s] [ 81%] Built target path_follower_node
+[0.074s] [ 81%] Built target car_control
+[0.081s] [ 83%] Built target car_control__py
+[0.090s] [ 90%] Built target car_control__rosidl_generator_py
+[0.098s] [ 93%] Built target car_control_s__rosidl_typesupport_fastrtps_c
+[0.099s] [ 96%] Built target car_control_s__rosidl_typesupport_introspection_c
+[0.100s] [100%] Built target car_control_s__rosidl_typesupport_c
+[0.127s] running egg_info
+[0.133s] writing car_control.egg-info/PKG-INFO
+[0.133s] writing dependency_links to car_control.egg-info/dependency_links.txt
+[0.133s] writing top-level names to car_control.egg-info/top_level.txt
+[0.151s] reading manifest file 'car_control.egg-info/SOURCES.txt'
+[0.151s] writing manifest file 'car_control.egg-info/SOURCES.txt'
+[0.163s] [100%] Built target ament_cmake_python_build_car_control_egg
+[0.168s] Invoked command in '/home/ulrikyi/master/naplab-niro/build/car_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/ulrikyi/master/naplab-niro/build/car_control -- -j32 -l32
+[0.172s] Invoking command in '/home/ulrikyi/master/naplab-niro/build/car_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/ulrikyi/master/naplab-niro/build/car_control
+[0.175s] -- Install configuration: ""
+[0.175s] -- Execute custom install script
+[0.175s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/ament_index/resource_index/rosidl_interfaces/car_control
+[0.178s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/VehicleState.json
+[0.181s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/EsfSensor.json
+[0.184s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/EsfStatus.json
+[0.187s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__functions.h
+[0.190s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__struct.h
+[0.192s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__type_support.h
+[0.195s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__functions.h
+[0.198s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__struct.h
+[0.200s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__type_support.h
+[0.203s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__functions.h
+[0.207s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__struct.h
+[0.210s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__type_support.h
+[0.213s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/esf_sensor.h
+[0.216s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/esf_status.h
+[0.219s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/rosidl_generator_c__visibility_control.h
+[0.222s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/vehicle_state.h
+[0.225s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/library_path.sh
+[0.228s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/library_path.dsv
+[0.231s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__rosidl_typesupport_fastrtps_c.h
+[0.234s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__rosidl_typesupport_fastrtps_c.h
+[0.238s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__rosidl_typesupport_fastrtps_c.h
+[0.241s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.244s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__builder.hpp
+[0.248s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__struct.hpp
+[0.251s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__traits.hpp
+[0.254s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__type_support.hpp
+[0.257s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__builder.hpp
+[0.260s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__struct.hpp
+[0.262s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__traits.hpp
+[0.265s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__type_support.hpp
+[0.269s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__builder.hpp
+[0.271s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__struct.hpp
+[0.275s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__traits.hpp
+[0.278s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__type_support.hpp
+[0.280s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/esf_sensor.hpp
+[0.283s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/esf_status.hpp
+[0.286s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.290s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/vehicle_state.hpp
+[0.293s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__rosidl_typesupport_fastrtps_cpp.hpp
+[0.296s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__rosidl_typesupport_fastrtps_cpp.hpp
+[0.298s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__rosidl_typesupport_fastrtps_cpp.hpp
+[0.302s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.305s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__rosidl_typesupport_introspection_c.h
+[0.308s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__rosidl_typesupport_introspection_c.h
+[0.311s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__rosidl_typesupport_introspection_c.h
+[0.314s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.318s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__rosidl_typesupport_introspection_cpp.hpp
+[0.321s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__rosidl_typesupport_introspection_cpp.hpp
+[0.324s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__rosidl_typesupport_introspection_cpp.hpp
+[0.327s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/pythonpath.sh
+[0.331s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/pythonpath.dsv
+[0.334s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control-0.0.0-py3.12.egg-info/PKG-INFO
+[0.338s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control-0.0.0-py3.12.egg-info/SOURCES.txt
+[0.341s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control-0.0.0-py3.12.egg-info/dependency_links.txt
+[0.344s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control-0.0.0-py3.12.egg-info/top_level.txt
+[0.347s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/__init__.py
+[0.350s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/_car_control_s.ep.rosidl_typesupport_c.c
+[0.353s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/_car_control_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.356s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/_car_control_s.ep.rosidl_typesupport_introspection_c.c
+[0.359s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/car_control_s__rosidl_typesupport_c.so
+[0.362s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/car_control_s__rosidl_typesupport_fastrtps_c.so
+[0.365s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/car_control_s__rosidl_typesupport_introspection_c.so
+[0.368s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/__init__.py
+[0.371s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_esf_sensor.py
+[0.374s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_esf_sensor_s.c
+[0.376s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_esf_status.py
+[0.379s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_esf_status_s.c
+[0.382s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_vehicle_state.py
+[0.385s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_vehicle_state_s.c
+[0.388s] -- Up-to-date symlink: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/car_control_s__rosidl_typesupport_fastrtps_c.so
+[0.388s] -- Up-to-date symlink: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/car_control_s__rosidl_typesupport_introspection_c.so
+[0.388s] -- Up-to-date symlink: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/car_control_s__rosidl_typesupport_c.so
+[0.389s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/ament_index/resource_index/rust_packages/car_control
+[0.392s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/rust/Cargo.toml
+[0.394s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/rust/build.rs
+[0.397s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/rust/src/lib.rs
+[0.400s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/rust/src/msg.rs
+[0.403s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/rust/src/msg/rmw.rs
+[0.406s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/VehicleState.idl
+[0.409s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/EsfSensor.idl
+[0.412s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/EsfStatus.idl
+[0.415s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/VehicleState.msg
+[0.418s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/EsfSensor.msg
+[0.421s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/EsfStatus.msg
+[0.424s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/car_control/gnss_node
+[0.427s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/car_control/comma_node
+[0.430s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/car_control/path_follower_node
+[0.433s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/car_control/dashboard_server.py
+[0.435s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/car_control/tfv6_node.py
+[0.438s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/car_control/extract_gps_path.py
+[0.441s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/car_control/compare_waypoints.py
+[0.444s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/car_control/dashboard.html
+[0.447s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/launch/car_control_all.launch.py
+[0.450s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/ament_index/resource_index/package_run_dependencies/car_control
+[0.453s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/ament_index/resource_index/parent_prefix_path/car_control
+[0.455s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/ament_prefix_path.sh
+[0.458s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/ament_prefix_path.dsv
+[0.461s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/path.sh
+[0.464s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/path.dsv
+[0.467s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/local_setup.bash
+[0.470s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/local_setup.sh
+[0.473s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/local_setup.zsh
+[0.476s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/local_setup.dsv
+[0.479s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/package.dsv
+[0.482s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/ament_index/resource_index/packages/car_control
+[0.486s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/rosidl_cmake-extras.cmake
+[0.489s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.491s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.495s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/ament_cmake_export_libraries-extras.cmake
+[0.498s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/ament_cmake_export_targets-extras.cmake
+[0.501s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.504s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.507s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_controlConfig.cmake
+[0.510s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_controlConfig-version.cmake
+[0.513s] -- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/package.xml
+[0.516s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_generator_c.so
+[0.517s] -- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_generator_c.so" to ""
+[0.517s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_fastrtps_c.so
+[0.517s] -- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_fastrtps_c.so" to ""
+[0.517s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_fastrtps_cpp.so
+[0.517s] -- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_fastrtps_cpp.so" to ""
+[0.517s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_introspection_c.so
+[0.517s] -- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_introspection_c.so" to ""
+[0.517s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_c.so
+[0.517s] -- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_c.so" to ""
+[0.517s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_introspection_cpp.so
+[0.517s] -- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_introspection_cpp.so" to ""
+[0.517s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_cpp.so
+[0.517s] -- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_cpp.so" to ""
+[0.537s] Listing '/home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control'...
+[0.537s] Compiling '/home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/__init__.py'...
+[0.537s] Listing '/home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg'...
+[0.537s] Compiling '/home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/__init__.py'...
+[0.537s] Compiling '/home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_esf_sensor.py'...
+[0.537s] Compiling '/home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_esf_status.py'...
+[0.537s] Compiling '/home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_vehicle_state.py'...
+[0.540s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_generator_py.so
+[0.540s] -- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_generator_py.so" to ""
+[0.540s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_generator_cExport.cmake
+[0.540s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_generator_cExport-noconfig.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_typesupport_fastrtps_cExport.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_generator_cppExport.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_introspection_cExport.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_cExport.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_cExport-noconfig.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_introspection_cppExport.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_cppExport.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_cppExport-noconfig.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_generator_pyExport.cmake
+[0.541s] -- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_generator_pyExport-noconfig.cmake
+[0.542s] Invoked command in '/home/ulrikyi/master/naplab-niro/build/car_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/ulrikyi/master/naplab-niro/build/car_control

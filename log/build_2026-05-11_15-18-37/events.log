@@ -1,0 +1,407 @@
+[0.000000] (-) TimerEvent: {}
+[0.000159] (car_control) JobQueued: {'identifier': 'car_control', 'dependencies': OrderedDict()}
+[0.000184] (car_control) JobStarted: {'identifier': 'car_control'}
+[0.004205] (car_control) JobProgress: {'identifier': 'car_control', 'progress': 'cmake'}
+[0.004490] (car_control) Command: {'cmd': ['/usr/bin/cmake', '/home/ulrikyi/master/naplab-niro', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ulrikyi/master/naplab-niro/install/car_control'], 'cwd': '/home/ulrikyi/master/naplab-niro/build/car_control', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '', 'OPENSCENE_DATA_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/navsim_workspace/dataset', 'USER': 'ulrikyi', 'XDG_SESSION_TYPE': 'x11', 'NAVSIM_EXP_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/navsim_workspace/exp', 'ROS_APT_SOURCE_VERSION': '1.2.0', 'CARLA_VERSION': '0915', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ulrikyi/master/sim/mixture-of-styles/install/car_control/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-13.1/lib64', 'PY123D_DATA_ROOT': '/home/ulrikyi/master/sim/lead/data/carla_leaderboard2_py123d', 'HOME': '/home/ulrikyi', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/ulrikyi/master/sim/mixture-of-styles', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/ulrikyi/.nvm/versions/node/v24.14.0/bin', 'NVM_INC': '/home/ulrikyi/.nvm/versions/node/v24.14.0/include/node', 'LEAD_PROJECT_ROOT': '/home/ulrikyi/master/sim/lead', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '3043', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1001/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/ulrikyi/miniconda3', 'CARLA_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/CARLA_0915', 'NVM_DIR': '/home/ulrikyi/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/ulrikyi/master/sim/mixture-of-styles/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ulrikyi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ulrikyi', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'WINDOWPATH': '2', 'NUPLAN_MAP_VERSION': 'nuplan-maps-v1.0', 'PATH': '/opt/ros/jazzy/bin:/home/ulrikyi/.nvm/versions/node/v25.8.0/bin:/home/ulrikyi/.nvm/versions/node/v24.14.0/bin:/usr/local/cuda-13.1/bin:/home/ulrikyi/miniconda3/condabin:/home/ulrikyi/master/sim/lead/scripts:/home/ulrikyi/master/sim/lead:/home/ulrikyi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ulrikyi/.local/bin:/home/ulrikyi/.local/bin', 'SESSION_MANAGER': 'local/vcxr32:@/tmp/.ICE-unix/3012,unix/vcxr32:/tmp/.ICE-unix/3012', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/15e04b64_f427_4933_8012_e71cc6dbe923', 'XDG_RUNTIME_DIR': '/run/user/1001', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1001/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.149', 'SSH_AUTH_SOCK': '/run/user/1001/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/ulrikyi/master/sim/mixture-of-styles/install/car_control:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/ulrikyi/miniconda3/bin/python', 'SHELL': '/bin/bash', 'NAVSIM_DEVKIT_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/navsim_workspace/navsimv1.1', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': '', 'GPG_AGENT_INFO': '/run/user/1001/gnupg/S.gpg-agent:0:1', '_CONDA_EXE': '/home/ulrikyi/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'NUPLAN_MAPS_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/navsim_workspace/dataset/maps', 'PWD': '/home/ulrikyi/master/naplab-niro/build/car_control', 'CUDA_HOME': '/usr/local/cuda-13.1', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/ulrikyi/miniconda3/bin/conda', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/ulrikyi/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ulrikyi/master/sim/mixture-of-styles/install/car_control/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/home/ulrikyi/master/sim/lead/3rd_party/CARLA_0915/PythonAPI/carla:', 'CONDA_PREFIX': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/ulrikyi/master/sim/mixture-of-styles/install/car_control:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.036407] (car_control) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.064446] (car_control) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.071595] (car_control) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.099594] (-) TimerEvent: {}
+[0.109861] (car_control) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.114051] (car_control) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.114311] (car_control) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.114548] (car_control) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.118235] (car_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.154440] (car_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.158544] (car_control) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.158676] (car_control) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.158882] (car_control) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.160079] (car_control) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.199657] (-) TimerEvent: {}
+[0.224534] (car_control) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.257918] (car_control) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.269160] (car_control) StdoutLine: {'line': b'-- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.284807] (car_control) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.290210] (car_control) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.296062] (car_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.299733] (-) TimerEvent: {}
+[0.302686] (car_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.334096] (car_control) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.335234] (car_control) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.371401] (car_control) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[0.381557] (car_control) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[0.391878] (car_control) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.399785] (-) TimerEvent: {}
+[0.426809] (car_control) StdoutLine: {'line': b'-- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.433297] (car_control) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[0.451865] (car_control) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.7 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[0.464963] (car_control) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.471505] (car_control) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.472787] (car_control) StdoutLine: {'line': b'-- Found nlohmann_json: /usr/share/cmake/nlohmann_json/nlohmann_jsonConfig.cmake (found version "3.11.3") \n'}
+[0.499850] (-) TimerEvent: {}
+[0.599965] (-) TimerEvent: {}
+[0.700135] (-) TimerEvent: {}
+[0.746402] (car_control) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[0.800220] (-) TimerEvent: {}
+[0.900340] (-) TimerEvent: {}
+[1.000453] (-) TimerEvent: {}
+[1.094261] (car_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.100532] (-) TimerEvent: {}
+[1.200690] (-) TimerEvent: {}
+[1.230029] (car_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.231242] (car_control) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[1.293622] (car_control) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[1.300749] (-) TimerEvent: {}
+[1.400864] (-) TimerEvent: {}
+[1.492306] (car_control) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[1.500951] (-) TimerEvent: {}
+[1.533937] (car_control) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.535651] (car_control) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[1.550848] (car_control) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.551366] (car_control) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/ulrikyi/master/naplab-niro/include;$<BUILD_INTERFACE:/home/ulrikyi/master/naplab-niro/build/car_control/rosidl_generator_c>;$<BUILD_INTERFACE:/home/ulrikyi/master/naplab-niro/build/car_control/rosidl_typesupport_fastrtps_c>;$<BUILD_INTERFACE:/home/ulrikyi/master/naplab-niro/build/car_control/rosidl_generator_cpp>;$<BUILD_INTERFACE:/home/ulrikyi/master/naplab-niro/build/car_control/rosidl_typesupport_fastrtps_cpp>;$<BUILD_INTERFACE:/home/ulrikyi/master/naplab-niro/build/car_control/rosidl_typesupport_introspection_c>;$<BUILD_INTERFACE:/home/ulrikyi/master/naplab-niro/build/car_control/rosidl_typesupport_introspection_cpp>;/home/ulrikyi/master/naplab-niro/build/car_control/rosidl_generator_c;/home/ulrikyi/master/naplab-niro/build/car_control/rosidl_generator_py\n'}
+[1.551418] (car_control) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.552077] (car_control) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.552120] (car_control) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[1.553053] (car_control) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.553659] (car_control) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.556606] (car_control) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.556675] (car_control) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.557251] (car_control) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.558569] (car_control) StdoutLine: {'line': b'-- Configuring done (1.5s)\n'}
+[1.579139] (car_control) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.585119] (car_control) StdoutLine: {'line': b'-- Build files have been written to: /home/ulrikyi/master/naplab-niro/build/car_control\n'}
+[1.593003] (car_control) CommandEnded: {'returncode': 0}
+[1.593350] (car_control) JobProgress: {'identifier': 'car_control', 'progress': 'build'}
+[1.593706] (car_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ulrikyi/master/naplab-niro/build/car_control', '--', '-j32', '-l32'], 'cwd': '/home/ulrikyi/master/naplab-niro/build/car_control', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '', 'OPENSCENE_DATA_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/navsim_workspace/dataset', 'USER': 'ulrikyi', 'XDG_SESSION_TYPE': 'x11', 'NAVSIM_EXP_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/navsim_workspace/exp', 'ROS_APT_SOURCE_VERSION': '1.2.0', 'CARLA_VERSION': '0915', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ulrikyi/master/sim/mixture-of-styles/install/car_control/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-13.1/lib64', 'PY123D_DATA_ROOT': '/home/ulrikyi/master/sim/lead/data/carla_leaderboard2_py123d', 'HOME': '/home/ulrikyi', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/ulrikyi/master/sim/mixture-of-styles', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/ulrikyi/.nvm/versions/node/v24.14.0/bin', 'NVM_INC': '/home/ulrikyi/.nvm/versions/node/v24.14.0/include/node', 'LEAD_PROJECT_ROOT': '/home/ulrikyi/master/sim/lead', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '3043', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1001/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/ulrikyi/miniconda3', 'CARLA_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/CARLA_0915', 'NVM_DIR': '/home/ulrikyi/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/ulrikyi/master/sim/mixture-of-styles/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ulrikyi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ulrikyi', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'WINDOWPATH': '2', 'NUPLAN_MAP_VERSION': 'nuplan-maps-v1.0', 'PATH': '/opt/ros/jazzy/bin:/home/ulrikyi/.nvm/versions/node/v25.8.0/bin:/home/ulrikyi/.nvm/versions/node/v24.14.0/bin:/usr/local/cuda-13.1/bin:/home/ulrikyi/miniconda3/condabin:/home/ulrikyi/master/sim/lead/scripts:/home/ulrikyi/master/sim/lead:/home/ulrikyi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ulrikyi/.local/bin:/home/ulrikyi/.local/bin', 'SESSION_MANAGER': 'local/vcxr32:@/tmp/.ICE-unix/3012,unix/vcxr32:/tmp/.ICE-unix/3012', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/15e04b64_f427_4933_8012_e71cc6dbe923', 'XDG_RUNTIME_DIR': '/run/user/1001', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1001/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.149', 'SSH_AUTH_SOCK': '/run/user/1001/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/ulrikyi/master/sim/mixture-of-styles/install/car_control:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/ulrikyi/miniconda3/bin/python', 'SHELL': '/bin/bash', 'NAVSIM_DEVKIT_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/navsim_workspace/navsimv1.1', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': '', 'GPG_AGENT_INFO': '/run/user/1001/gnupg/S.gpg-agent:0:1', '_CONDA_EXE': '/home/ulrikyi/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'NUPLAN_MAPS_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/navsim_workspace/dataset/maps', 'PWD': '/home/ulrikyi/master/naplab-niro/build/car_control', 'CUDA_HOME': '/usr/local/cuda-13.1', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/ulrikyi/miniconda3/bin/conda', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/ulrikyi/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ulrikyi/master/sim/mixture-of-styles/install/car_control/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/home/ulrikyi/master/sim/lead/3rd_party/CARLA_0915/PythonAPI/carla:', 'CONDA_PREFIX': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/ulrikyi/master/sim/mixture-of-styles/install/car_control:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[1.601001] (-) TimerEvent: {}
+[1.613762] (car_control) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[1.615704] (car_control) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[1.617222] (car_control) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_symlink_car_control\n'}
+[1.697547] (car_control) StdoutLine: {'line': b'running egg_info\n'}
+[1.697952] (car_control) StdoutLine: {'line': b'creating car_control.egg-info\n'}
+[1.701038] (-) TimerEvent: {}
+[1.704037] (car_control) StdoutLine: {'line': b'writing car_control.egg-info/PKG-INFO\n'}
+[1.704130] (car_control) StdoutLine: {'line': b'writing dependency_links to car_control.egg-info/dependency_links.txt\n'}
+[1.704196] (car_control) StdoutLine: {'line': b'writing top-level names to car_control.egg-info/top_level.txt\n'}
+[1.704239] (car_control) StdoutLine: {'line': b"writing manifest file 'car_control.egg-info/SOURCES.txt'\n"}
+[1.722161] (car_control) StdoutLine: {'line': b"reading manifest file 'car_control.egg-info/SOURCES.txt'\n"}
+[1.722373] (car_control) StdoutLine: {'line': b"writing manifest file 'car_control.egg-info/SOURCES.txt'\n"}
+[1.734499] (car_control) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_build_car_control_egg\n'}
+[1.801094] (-) TimerEvent: {}
+[1.804239] (car_control) StdoutLine: {'line': b'[  3%] Built target car_control__rosidl_generator_type_description\n'}
+[1.807895] (car_control) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[1.811590] (car_control) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[1.814464] (car_control) StdoutLine: {'line': b'[  6%] Built target car_control__rs\n'}
+[1.901161] (-) TimerEvent: {}
+[2.001347] (-) TimerEvent: {}
+[2.029705] (car_control) StdoutLine: {'line': b'[  6%] Built target car_control__cpp\n'}
+[2.048951] (car_control) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_generator_c.dir/rosidl_generator_c/car_control/msg/detail/vehicle_state__functions.c.o\x1b[0m\n'}
+[2.049261] (car_control) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_generator_c.dir/rosidl_generator_c/car_control/msg/detail/vehicle_state__description.c.o\x1b[0m\n'}
+[2.049301] (car_control) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_generator_c.dir/rosidl_generator_c/car_control/msg/detail/vehicle_state__type_support.c.o\x1b[0m\n'}
+[2.049328] (car_control) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_generator_c.dir/rosidl_generator_c/car_control/msg/detail/esf_sensor__description.c.o\x1b[0m\n'}
+[2.049351] (car_control) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_generator_c.dir/rosidl_generator_c/car_control/msg/detail/esf_sensor__functions.c.o\x1b[0m\n'}
+[2.049403] (car_control) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_generator_c.dir/rosidl_generator_c/car_control/msg/detail/esf_sensor__type_support.c.o\x1b[0m\n'}
+[2.049785] (car_control) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_generator_c.dir/rosidl_generator_c/car_control/msg/detail/esf_status__type_support.c.o\x1b[0m\n'}
+[2.049880] (car_control) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_generator_c.dir/rosidl_generator_c/car_control/msg/detail/esf_status__description.c.o\x1b[0m\n'}
+[2.049977] (car_control) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_generator_c.dir/rosidl_generator_c/car_control/msg/detail/esf_status__functions.c.o\x1b[0m\n'}
+[2.076270] (car_control) StdoutLine: {'line': b'[ 22%] \x1b[32m\x1b[1mLinking C shared library libcar_control__rosidl_generator_c.so\x1b[0m\n'}
+[2.091257] (car_control) StdoutLine: {'line': b'[ 22%] Built target car_control__rosidl_generator_c\n'}
+[2.095703] (car_control) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.095736] (car_control) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.095766] (car_control) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.095787] (car_control) StdoutLine: {'line': b'[ 29%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[2.096704] (car_control) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[2.096962] (car_control) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.101395] (-) TimerEvent: {}
+[2.201514] (-) TimerEvent: {}
+[2.301672] (-) TimerEvent: {}
+[2.305633] (car_control) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/car_control/msg/vehicle_state__type_support.cpp.o\x1b[0m\n'}
+[2.305772] (car_control) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/car_control/msg/esf_status__type_support.cpp.o\x1b[0m\n'}
+[2.305897] (car_control) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/car_control/msg/esf_sensor__type_support.cpp.o\x1b[0m\n'}
+[2.313956] (car_control) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/car_control/msg/vehicle_state__type_support.cpp.o\x1b[0m\n'}
+[2.314055] (car_control) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/car_control/msg/esf_sensor__type_support.cpp.o\x1b[0m\n'}
+[2.314248] (car_control) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/car_control/msg/esf_status__type_support.cpp.o\x1b[0m\n'}
+[2.320301] (car_control) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/car_control/msg/detail/esf_status__type_support.cpp.o\x1b[0m\n'}
+[2.320471] (car_control) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/car_control/msg/detail/esf_sensor__type_support.cpp.o\x1b[0m\n'}
+[2.320523] (car_control) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/car_control/msg/detail/vehicle_state__type_support.cpp.o\x1b[0m\n'}
+[2.322852] (car_control) StdoutLine: {'line': b'[ 49%] \x1b[32m\x1b[1mLinking CXX shared library libcar_control__rosidl_typesupport_c.so\x1b[0m\n'}
+[2.323375] (car_control) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/car_control/msg/detail/esf_status__type_support.c.o\x1b[0m\n'}
+[2.323731] (car_control) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/car_control/msg/detail/vehicle_state__type_support.c.o\x1b[0m\n'}
+[2.323779] (car_control) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/car_control/msg/detail/esf_sensor__type_support.c.o\x1b[0m\n'}
+[2.340407] (car_control) StdoutLine: {'line': b'[ 55%] \x1b[32m\x1b[1mLinking C shared library libcar_control__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[2.340537] (car_control) StdoutLine: {'line': b'[ 55%] Built target car_control__rosidl_typesupport_c\n'}
+[2.342760] (car_control) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/car_control/msg/detail/dds_fastrtps/vehicle_state__type_support.cpp.o\x1b[0m\n'}
+[2.342839] (car_control) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/car_control/msg/detail/dds_fastrtps/esf_sensor__type_support.cpp.o\x1b[0m\n'}
+[2.343131] (car_control) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/car_control/msg/detail/dds_fastrtps/esf_status__type_support.cpp.o\x1b[0m\n'}
+[2.351716] (car_control) StdoutLine: {'line': b'[ 60%] Built target car_control__rosidl_typesupport_introspection_c\n'}
+[2.354923] (car_control) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/car_control/msg/detail/vehicle_state__type_support_c.cpp.o\x1b[0m\n'}
+[2.355122] (car_control) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/car_control/msg/detail/esf_sensor__type_support_c.cpp.o\x1b[0m\n'}
+[2.355374] (car_control) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/car_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/car_control/msg/detail/esf_status__type_support_c.cpp.o\x1b[0m\n'}
+[2.401793] (-) TimerEvent: {}
+[2.439089] (car_control) StdoutLine: {'line': b'[ 67%] \x1b[32m\x1b[1mLinking CXX shared library libcar_control__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[2.456921] (car_control) StdoutLine: {'line': b'[ 67%] Built target car_control__rosidl_typesupport_cpp\n'}
+[2.465272] (car_control) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/comma_node.dir/src/comma_node.cpp.o\x1b[0m\n'}
+[2.465356] (car_control) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/path_follower_node.dir/src/path_follower_node.cpp.o\x1b[0m\n'}
+[2.466410] (car_control) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/gnss_node.dir/src/gnss_node.cpp.o\x1b[0m\n'}
+[2.475691] (car_control) StdoutLine: {'line': b'[ 73%] \x1b[32m\x1b[1mLinking CXX shared library libcar_control__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[2.501850] (-) TimerEvent: {}
+[2.507869] (car_control) StdoutLine: {'line': b'[ 73%] Built target car_control__rosidl_typesupport_introspection_cpp\n'}
+[2.549165] (car_control) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library libcar_control__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[2.553462] (car_control) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library libcar_control__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[2.579536] (car_control) StdoutLine: {'line': b'[ 77%] Built target car_control__rosidl_typesupport_fastrtps_c\n'}
+[2.587203] (car_control) StdoutLine: {'line': b'[ 77%] Built target car_control__rosidl_typesupport_fastrtps_cpp\n'}
+[2.594032] (car_control) StdoutLine: {'line': b'[ 77%] Built target car_control\n'}
+[2.600588] (car_control) StdoutLine: {'line': b'[ 78%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[2.601904] (-) TimerEvent: {}
+[2.702007] (-) TimerEvent: {}
+[2.802144] (-) TimerEvent: {}
+[2.902290] (-) TimerEvent: {}
+[2.987942] (car_control) StdoutLine: {'line': b'[ 78%] Built target car_control__py\n'}
+[2.994662] (car_control) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_generator_py.dir/rosidl_generator_py/car_control/msg/_esf_sensor_s.c.o\x1b[0m\n'}
+[2.994728] (car_control) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_generator_py.dir/rosidl_generator_py/car_control/msg/_esf_status_s.c.o\x1b[0m\n'}
+[2.995631] (car_control) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/car_control__rosidl_generator_py.dir/rosidl_generator_py/car_control/msg/_vehicle_state_s.c.o\x1b[0m\n'}
+[3.002343] (-) TimerEvent: {}
+[3.048866] (car_control) StdoutLine: {'line': b'[ 85%] \x1b[32m\x1b[1mLinking C shared library libcar_control__rosidl_generator_py.so\x1b[0m\n'}
+[3.064827] (car_control) StdoutLine: {'line': b'[ 85%] Built target car_control__rosidl_generator_py\n'}
+[3.071148] (car_control) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding C object CMakeFiles/car_control_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/car_control/_car_control_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[3.071343] (car_control) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/car_control_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/car_control/_car_control_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[3.071451] (car_control) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/car_control_s__rosidl_typesupport_c.dir/rosidl_generator_py/car_control/_car_control_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[3.102405] (-) TimerEvent: {}
+[3.112080] (car_control) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/car_control/car_control_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[3.112343] (car_control) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/car_control/car_control_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[3.112672] (car_control) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/car_control/car_control_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[3.122698] (car_control) StdoutLine: {'line': b'[ 95%] Built target car_control_s__rosidl_typesupport_fastrtps_c\n'}
+[3.122772] (car_control) StdoutLine: {'line': b'[ 95%] Built target car_control_s__rosidl_typesupport_c\n'}
+[3.122809] (car_control) StdoutLine: {'line': b'[ 95%] Built target car_control_s__rosidl_typesupport_introspection_c\n'}
+[3.202477] (-) TimerEvent: {}
+[3.302615] (-) TimerEvent: {}
+[3.402745] (-) TimerEvent: {}
+[3.502884] (-) TimerEvent: {}
+[3.603003] (-) TimerEvent: {}
+[3.703100] (-) TimerEvent: {}
+[3.803185] (-) TimerEvent: {}
+[3.903293] (-) TimerEvent: {}
+[4.003389] (-) TimerEvent: {}
+[4.103474] (-) TimerEvent: {}
+[4.203559] (-) TimerEvent: {}
+[4.303644] (-) TimerEvent: {}
+[4.403730] (-) TimerEvent: {}
+[4.503816] (-) TimerEvent: {}
+[4.603905] (-) TimerEvent: {}
+[4.703993] (-) TimerEvent: {}
+[4.804165] (-) TimerEvent: {}
+[4.904273] (-) TimerEvent: {}
+[5.004361] (-) TimerEvent: {}
+[5.104446] (-) TimerEvent: {}
+[5.204531] (-) TimerEvent: {}
+[5.304617] (-) TimerEvent: {}
+[5.404704] (-) TimerEvent: {}
+[5.504788] (-) TimerEvent: {}
+[5.604878] (-) TimerEvent: {}
+[5.704976] (-) TimerEvent: {}
+[5.805136] (-) TimerEvent: {}
+[5.905258] (-) TimerEvent: {}
+[6.005347] (-) TimerEvent: {}
+[6.105434] (-) TimerEvent: {}
+[6.205520] (-) TimerEvent: {}
+[6.305606] (-) TimerEvent: {}
+[6.405692] (-) TimerEvent: {}
+[6.505780] (-) TimerEvent: {}
+[6.605895] (-) TimerEvent: {}
+[6.705989] (-) TimerEvent: {}
+[6.806115] (-) TimerEvent: {}
+[6.906206] (-) TimerEvent: {}
+[6.982141] (car_control) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking CXX executable comma_node\x1b[0m\n'}
+[7.006276] (-) TimerEvent: {}
+[7.106374] (-) TimerEvent: {}
+[7.117046] (car_control) StdoutLine: {'line': b'[ 96%] Built target comma_node\n'}
+[7.206421] (-) TimerEvent: {}
+[7.306530] (-) TimerEvent: {}
+[7.406666] (-) TimerEvent: {}
+[7.506790] (-) TimerEvent: {}
+[7.606905] (-) TimerEvent: {}
+[7.702928] (car_control) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking CXX executable gnss_node\x1b[0m\n'}
+[7.706966] (-) TimerEvent: {}
+[7.807079] (-) TimerEvent: {}
+[7.864246] (car_control) StdoutLine: {'line': b'[ 98%] Built target gnss_node\n'}
+[7.907125] (-) TimerEvent: {}
+[8.007223] (-) TimerEvent: {}
+[8.107343] (-) TimerEvent: {}
+[8.207444] (-) TimerEvent: {}
+[8.307535] (-) TimerEvent: {}
+[8.407613] (-) TimerEvent: {}
+[8.507689] (-) TimerEvent: {}
+[8.607791] (-) TimerEvent: {}
+[8.707872] (-) TimerEvent: {}
+[8.807969] (-) TimerEvent: {}
+[8.908050] (-) TimerEvent: {}
+[8.957530] (car_control) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable path_follower_node\x1b[0m\n'}
+[9.008112] (-) TimerEvent: {}
+[9.108223] (-) TimerEvent: {}
+[9.162135] (car_control) StdoutLine: {'line': b'[100%] Built target path_follower_node\n'}
+[9.168138] (car_control) CommandEnded: {'returncode': 0}
+[9.168682] (car_control) JobProgress: {'identifier': 'car_control', 'progress': 'install'}
+[9.172061] (car_control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ulrikyi/master/naplab-niro/build/car_control'], 'cwd': '/home/ulrikyi/master/naplab-niro/build/car_control', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '', 'OPENSCENE_DATA_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/navsim_workspace/dataset', 'USER': 'ulrikyi', 'XDG_SESSION_TYPE': 'x11', 'NAVSIM_EXP_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/navsim_workspace/exp', 'ROS_APT_SOURCE_VERSION': '1.2.0', 'CARLA_VERSION': '0915', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ulrikyi/master/sim/mixture-of-styles/install/car_control/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-13.1/lib64', 'PY123D_DATA_ROOT': '/home/ulrikyi/master/sim/lead/data/carla_leaderboard2_py123d', 'HOME': '/home/ulrikyi', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/ulrikyi/master/sim/mixture-of-styles', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/ulrikyi/.nvm/versions/node/v24.14.0/bin', 'NVM_INC': '/home/ulrikyi/.nvm/versions/node/v24.14.0/include/node', 'LEAD_PROJECT_ROOT': '/home/ulrikyi/master/sim/lead', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '3043', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1001/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/ulrikyi/miniconda3', 'CARLA_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/CARLA_0915', 'NVM_DIR': '/home/ulrikyi/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/ulrikyi/master/sim/mixture-of-styles/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ulrikyi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ulrikyi', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'WINDOWPATH': '2', 'NUPLAN_MAP_VERSION': 'nuplan-maps-v1.0', 'PATH': '/opt/ros/jazzy/bin:/home/ulrikyi/.nvm/versions/node/v25.8.0/bin:/home/ulrikyi/.nvm/versions/node/v24.14.0/bin:/usr/local/cuda-13.1/bin:/home/ulrikyi/miniconda3/condabin:/home/ulrikyi/master/sim/lead/scripts:/home/ulrikyi/master/sim/lead:/home/ulrikyi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ulrikyi/.local/bin:/home/ulrikyi/.local/bin', 'SESSION_MANAGER': 'local/vcxr32:@/tmp/.ICE-unix/3012,unix/vcxr32:/tmp/.ICE-unix/3012', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/15e04b64_f427_4933_8012_e71cc6dbe923', 'XDG_RUNTIME_DIR': '/run/user/1001', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1001/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.149', 'SSH_AUTH_SOCK': '/run/user/1001/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/ulrikyi/master/sim/mixture-of-styles/install/car_control:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/ulrikyi/miniconda3/bin/python', 'SHELL': '/bin/bash', 'NAVSIM_DEVKIT_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/navsim_workspace/navsimv1.1', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': '', 'GPG_AGENT_INFO': '/run/user/1001/gnupg/S.gpg-agent:0:1', '_CONDA_EXE': '/home/ulrikyi/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'NUPLAN_MAPS_ROOT': '/home/ulrikyi/master/sim/lead/3rd_party/navsim_workspace/dataset/maps', 'PWD': '/home/ulrikyi/master/naplab-niro/build/car_control', 'CUDA_HOME': '/usr/local/cuda-13.1', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/ulrikyi/miniconda3/bin/conda', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/ulrikyi/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ulrikyi/master/sim/mixture-of-styles/install/car_control/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/home/ulrikyi/master/sim/lead/3rd_party/CARLA_0915/PythonAPI/carla:', 'CONDA_PREFIX': '', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/ulrikyi/master/sim/mixture-of-styles/install/car_control:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[9.175343] (car_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.175621] (car_control) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[9.175761] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/ament_index/resource_index/rosidl_interfaces/car_control\n'}
+[9.178920] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/VehicleState.json\n'}
+[9.181706] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/EsfSensor.json\n'}
+[9.184454] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/EsfStatus.json\n'}
+[9.187391] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__functions.h\n'}
+[9.190107] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__struct.h\n'}
+[9.193161] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__type_support.h\n'}
+[9.196111] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__functions.h\n'}
+[9.198797] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__struct.h\n'}
+[9.201653] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__type_support.h\n'}
+[9.204353] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__functions.h\n'}
+[9.207601] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__struct.h\n'}
+[9.208285] (-) TimerEvent: {}
+[9.210332] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__type_support.h\n'}
+[9.213087] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/esf_sensor.h\n'}
+[9.215762] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/esf_status.h\n'}
+[9.218568] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/rosidl_generator_c__visibility_control.h\n'}
+[9.221367] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/vehicle_state.h\n'}
+[9.225438] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/library_path.sh\n'}
+[9.228292] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/library_path.dsv\n'}
+[9.232265] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__rosidl_typesupport_fastrtps_c.h\n'}
+[9.235085] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__rosidl_typesupport_fastrtps_c.h\n'}
+[9.237849] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__rosidl_typesupport_fastrtps_c.h\n'}
+[9.241068] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[9.243894] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__builder.hpp\n'}
+[9.246575] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__struct.hpp\n'}
+[9.249288] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__traits.hpp\n'}
+[9.251977] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__type_support.hpp\n'}
+[9.255288] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__builder.hpp\n'}
+[9.258277] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__struct.hpp\n'}
+[9.261096] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__traits.hpp\n'}
+[9.263877] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__type_support.hpp\n'}
+[9.267196] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__builder.hpp\n'}
+[9.269900] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__struct.hpp\n'}
+[9.273087] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__traits.hpp\n'}
+[9.276568] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__type_support.hpp\n'}
+[9.279326] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/esf_sensor.hpp\n'}
+[9.281970] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/esf_status.hpp\n'}
+[9.284845] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[9.289482] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/vehicle_state.hpp\n'}
+[9.292704] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[9.295388] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[9.298087] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[9.300722] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[9.303492] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__rosidl_typesupport_introspection_c.h\n'}
+[9.306484] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__rosidl_typesupport_introspection_c.h\n'}
+[9.308370] (-) TimerEvent: {}
+[9.309703] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__rosidl_typesupport_introspection_c.h\n'}
+[9.312385] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[9.315153] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_sensor__rosidl_typesupport_introspection_cpp.hpp\n'}
+[9.317816] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/esf_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[9.321113] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/include/car_control/car_control/msg/detail/vehicle_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[9.323788] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/pythonpath.sh\n'}
+[9.326556] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/pythonpath.dsv\n'}
+[9.330266] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[9.333023] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[9.336336] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[9.339030] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[9.342525] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/__init__.py\n'}
+[9.345309] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/_car_control_s.ep.rosidl_typesupport_c.c\n'}
+[9.347983] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/_car_control_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[9.351308] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/_car_control_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[9.354555] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/car_control_s__rosidl_typesupport_c.so\n'}
+[9.357338] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/car_control_s__rosidl_typesupport_fastrtps_c.so\n'}
+[9.360008] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/car_control_s__rosidl_typesupport_introspection_c.so\n'}
+[9.362696] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/__init__.py\n'}
+[9.365396] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_esf_sensor.py\n'}
+[9.368723] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_esf_sensor_s.c\n'}
+[9.371516] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_esf_status.py\n'}
+[9.374218] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_esf_status_s.c\n'}
+[9.377299] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_vehicle_state.py\n'}
+[9.380093] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_vehicle_state_s.c\n'}
+[9.382894] (car_control) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/car_control_s__rosidl_typesupport_fastrtps_c.so\n'}
+[9.383003] (car_control) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/car_control_s__rosidl_typesupport_introspection_c.so\n'}
+[9.383119] (car_control) StdoutLine: {'line': b'-- Up-to-date symlink: /home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/car_control_s__rosidl_typesupport_c.so\n'}
+[9.383218] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/ament_index/resource_index/rust_packages/car_control\n'}
+[9.386398] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/rust/Cargo.toml\n'}
+[9.389296] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/rust/build.rs\n'}
+[9.392025] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/rust/src/lib.rs\n'}
+[9.394819] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/rust/src/msg.rs\n'}
+[9.397527] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/rust/src/msg/rmw.rs\n'}
+[9.400350] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/VehicleState.idl\n'}
+[9.403169] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/EsfSensor.idl\n'}
+[9.405843] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/EsfStatus.idl\n'}
+[9.408449] (-) TimerEvent: {}
+[9.408552] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/VehicleState.msg\n'}
+[9.411862] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/EsfSensor.msg\n'}
+[9.414707] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/msg/EsfStatus.msg\n'}
+[9.417730] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/car_control/gnss_node\n'}
+[9.420576] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/car_control/comma_node\n'}
+[9.423318] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/car_control/path_follower_node\n'}
+[9.426121] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/car_control/dashboard_server.py\n'}
+[9.428775] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/car_control/tfv6_node.py\n'}
+[9.431511] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/lib/car_control/dashboard.html\n'}
+[9.434284] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/launch/car_control_all.launch.py\n'}
+[9.437070] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/ament_index/resource_index/package_run_dependencies/car_control\n'}
+[9.440082] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/ament_index/resource_index/parent_prefix_path/car_control\n'}
+[9.442789] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/ament_prefix_path.sh\n'}
+[9.446050] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/ament_prefix_path.dsv\n'}
+[9.448897] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/path.sh\n'}
+[9.451892] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/environment/path.dsv\n'}
+[9.454861] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/local_setup.bash\n'}
+[9.457716] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/local_setup.sh\n'}
+[9.460690] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/local_setup.zsh\n'}
+[9.463510] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/local_setup.dsv\n'}
+[9.466411] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/package.dsv\n'}
+[9.469206] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/ament_index/resource_index/packages/car_control\n'}
+[9.471923] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/rosidl_cmake-extras.cmake\n'}
+[9.474637] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[9.477448] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[9.480127] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[9.483138] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[9.486653] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[9.489562] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[9.493076] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_controlConfig.cmake\n'}
+[9.495764] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_controlConfig-version.cmake\n'}
+[9.498805] (car_control) StdoutLine: {'line': b'-- Symlinking: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/package.xml\n'}
+[9.501623] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_generator_c.so\n'}
+[9.501750] (car_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_generator_c.so" to ""\n'}
+[9.501801] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_fastrtps_c.so\n'}
+[9.501885] (car_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[9.501912] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_fastrtps_cpp.so\n'}
+[9.502005] (car_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[9.502037] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_introspection_c.so\n'}
+[9.502089] (car_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_introspection_c.so" to ""\n'}
+[9.502131] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_c.so\n'}
+[9.502174] (car_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_c.so" to ""\n'}
+[9.502212] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_introspection_cpp.so\n'}
+[9.502288] (car_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[9.502324] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_cpp.so\n'}
+[9.502384] (car_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_typesupport_cpp.so" to ""\n'}
+[9.508504] (-) TimerEvent: {}
+[9.521587] (car_control) StdoutLine: {'line': b"Listing '/home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control'...\n"}
+[9.521639] (car_control) StdoutLine: {'line': b"Compiling '/home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/__init__.py'...\n"}
+[9.521665] (car_control) StdoutLine: {'line': b"Listing '/home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg'...\n"}
+[9.521687] (car_control) StdoutLine: {'line': b"Compiling '/home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/__init__.py'...\n"}
+[9.521708] (car_control) StdoutLine: {'line': b"Compiling '/home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_esf_sensor.py'...\n"}
+[9.521728] (car_control) StdoutLine: {'line': b"Compiling '/home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_esf_status.py'...\n"}
+[9.521751] (car_control) StdoutLine: {'line': b"Compiling '/home/ulrikyi/master/naplab-niro/install/car_control/lib/python3.12/site-packages/car_control/msg/_vehicle_state.py'...\n"}
+[9.524022] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_generator_py.so\n'}
+[9.524231] (car_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ulrikyi/master/naplab-niro/install/car_control/lib/libcar_control__rosidl_generator_py.so" to ""\n'}
+[9.524307] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_generator_cExport.cmake\n'}
+[9.524356] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_generator_cExport-noconfig.cmake\n'}
+[9.524424] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[9.524478] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[9.524531] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_generator_cppExport.cmake\n'}
+[9.524580] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[9.524622] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[9.524663] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_introspection_cExport.cmake\n'}
+[9.524728] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[9.524774] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_cExport.cmake\n'}
+[9.524794] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[9.524813] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[9.524831] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[9.524849] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_cppExport.cmake\n'}
+[9.524866] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/car_control__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[9.524884] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_generator_pyExport.cmake\n'}
+[9.524902] (car_control) StdoutLine: {'line': b'-- Installing: /home/ulrikyi/master/naplab-niro/install/car_control/share/car_control/cmake/export_car_control__rosidl_generator_pyExport-noconfig.cmake\n'}
+[9.525679] (car_control) CommandEnded: {'returncode': 0}
+[9.533779] (car_control) JobEnded: {'identifier': 'car_control', 'rc': 0}
+[9.534038] (-) EventReactorShutdown: {}
